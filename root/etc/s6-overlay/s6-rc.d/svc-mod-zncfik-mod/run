@@ -6,7 +6,7 @@ if [[ -z "${CERT_RESOLVER:-}" ]]; then
 elif [[ -z "${MAIN_DOMAIN:-}" ]]; then
     echo "MAIN_DOMAIN not set" >&2
     exit 1
-elif [[ -z "${CERT_FILE:-}" ]] || [[ ! -d $CERT_FILE ]]; then
+elif [[ -z "${CERT_FILE:-}" ]] || [[ ! -f $CERT_FILE ]]; then
     echo "CERT_FILE not set or not found" >&2
     exit 1
 elif [[ -z "${OUTPUT_DIR:-}" ]] || [[ ! -d $OUTPUT_DIR ]]; then
