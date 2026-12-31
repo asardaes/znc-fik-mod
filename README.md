@@ -2,7 +2,7 @@ Mod to extract a Traefik certificate to use it with [ZNC](https://github.com/lin
 
 Env vars:
 
-- `CERT_DIR`: directory where Traefik stores its certificates JSON.
+- `CERT_FILE`: file where Traefik stores its certificates JSON.
 - `CERT_RESOLVER`: cert resolver as found inside the JSON.
 - `MAIN_DOMAIN`: main domain from the JSON certificate that shall be extracted.
 - `OUTPUT_DIR`: directory where the cert and key pair will be stored.
